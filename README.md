@@ -114,7 +114,13 @@ pytest -q
 
 ## Screenshots
 
-Add screenshots of the Home, Listings, Calculator, dashboards and AI assistant here after launching the app.
+![RentEase AI home dashboard](https://github.com/user-attachments/assets/9c777342-0876-4f9c-bb55-3cceef836568)
+
+![RentEase AI listings](https://github.com/user-attachments/assets/87564582-13d9-4625-93d4-c35d531db535)
+
+![RentEase AI rental calculator](https://github.com/user-attachments/assets/3688cd86-e81a-4e7f-9072-faee56ea3fde)
+
+![RentEase AI dashboard](https://github.com/user-attachments/assets/c0b7cc8c-1f18-4b84-9222-15c688e1884f)
 
 ## Future improvements
 
