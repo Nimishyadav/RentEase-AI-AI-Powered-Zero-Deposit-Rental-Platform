@@ -131,6 +131,3 @@ pytest -q
 - Real integration tests, observability and deployment hardening.
 - Accessible, responsive production frontend and real listing media/licensing.
 
-## Resume-ready description
-
-Built a Python rental-platform MVP with Streamlit, FastAPI and SQLAlchemy/SQLite, including validated REST endpoints, property search and management, dashboards, simulated move-out workflows, and deterministic contribution/refund estimates. Added optional Groq/LangChain and LangGraph agreement Q&A with PyMuPDF extraction, page-aware retrieval, Sentence Transformers embeddings and FAISS, plus no-key fallbacks and pytest coverage.
