@@ -267,10 +267,11 @@ The objective of RentEase AI is to explore how Artificial Intelligence, Generati
 
 It aims to create a more transparent and accessible rental experience while reducing the initial financial burden on tenants.
 
+<img width="1917" height="911" alt="Screenshot 2026-12-05 195844" src="https://github.com/user-attachments/assets/9c777342-0876-4f9c-bb55-3cceef836568" />
 <img width="1527" height="837" alt="Screenshot 2026-12-05 200147" src="https://github.com/user-attachments/assets/87564582-13d9-4625-93d4-c35d531db535" />
 <img width="1533" height="835" alt="Screenshot 2026-12-05 200048" src="https://github.com/user-attachments/assets/3688cd86-e81a-4e7f-9072-faee56ea3fde" />
 <img width="1530" height="831" alt="Screenshot 2026-12-05 195942" src="https://github.com/user-attachments/assets/c0b7cc8c-1f18-4b84-9222-15c688e1884f" />
-<img width="1917" height="911" alt="Screenshot 2026-12-05 195844" src="https://github.com/user-attachments/assets/9c777342-0876-4f9c-bb55-3cceef836568" />
+
 
 
 
