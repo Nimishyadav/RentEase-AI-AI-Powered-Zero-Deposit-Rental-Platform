@@ -1,0 +1,30 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--navy:#10233f;--blue:#2764e7;--muted:#66758b;--pale:#f4f7fb;--line:#e5eaf1;--mint:#dff6ed}
+.stApp{background:var(--pale);font-family:'DM Sans',sans-serif;color:var(--navy)}
+h1,h2,h3{font-family:'Manrope',sans-serif!important;letter-spacing:-.035em;color:var(--navy)}
+[data-testid="stSidebar"]{background:#fff;border-right:1px solid var(--line)}
+[data-testid="stSidebar"] *{font-family:'DM Sans',sans-serif}
+.hero{background:linear-gradient(120deg,#10233f 0%,#193c67 65%,#2764e7 100%);border-radius:24px;padding:44px 46px;color:white;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;width:320px;height:320px;border:1px solid #ffffff22;border-radius:50%;right:-80px;top:-130px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#89b3ff;margin:0 0 13px}
+.hero h1{color:#fff!important;font-size:42px;line-height:1.08;margin:0 0 15px;max-width:580px}
+.hero p{font-size:16px;line-height:1.6;color:#d4e2f6;max-width:560px}
+.pill{display:inline-block;padding:7px 12px;background:#ffffff18;border:1px solid #ffffff24;border-radius:30px;font-size:12px;margin:15px 6px 0 0;color:#eaf2ff}
+.metric{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-height:105px}
+.metric-label{font-size:12px;color:var(--muted);font-weight:600}.metric-value{font-family:'Manrope';font-size:25px;font-weight:800;margin-top:8px;color:var(--navy)}
+.property{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;margin-bottom:10px;transition:transform .2s,box-shadow .2s}.property:hover{transform:translateY(-2px);box-shadow:0 12px 30px #17304e12}
+.property img{width:100%;height:190px;object-fit:cover}.property-body{padding:17px}.property-title{font-family:'Manrope';font-weight:750;font-size:18px}.property-meta{color:var(--muted);font-size:13px;margin:6px 0 12px}.property-rent{font-weight:800;color:var(--blue);font-size:18px}
+.section-kicker{font-size:12px;color:var(--blue);text-transform:uppercase;letter-spacing:.13em;font-weight:700}
+.notice{background:#fff8e8;border:1px solid #f2e0b8;color:#745919;padding:11px 15px;border-radius:12px;font-size:12px}
+div.stButton>button{border-radius:10px;border:0;background:var(--blue);color:white;font-weight:650;padding:.58rem 1rem}
+div.stButton>button:hover{background:#174fc4;color:white}
+/* Keep Streamlit labels and controls readable across light/dark browser themes. */
+.stApp [data-testid="stWidgetLabel"] p,.stApp label,.stApp [data-testid="stSlider"] [data-testid="stTickBarMin"],.stApp [data-testid="stSlider"] [data-testid="stTickBarMax"]{color:#43546b!important}
+.stApp [data-baseweb="input"] input,.stApp [data-baseweb="select"] div{background-color:#fff!important;color:#10233f!important}
+.stApp [data-testid="stSlider"] [data-testid="stThumbValue"]{color:#43546b!important}
+.stApp [data-baseweb="select"] svg{fill:#43546b!important}
+</style>
+
+
+
